@@ -5,7 +5,7 @@
 - 🎓 Cursando Engenharia de Software na UNIVAG (5º semestre)
 - 💻 Atuação no **Projeto Easy Read** (UNIVAG) na estruturação de armazenamento local com IndexedDB/Dexie.js e conversão de obras em JSON/Markdown, além de participação no **DATAHack UNIVAG 2026** com filtragem e análise de dados em Python
 - 🔐 Direcionando os estudos para **Infraestrutura de TI, Suporte Técnico, Redes e Cibersegurança**
-- 🌱 Focando agora em: **Análise de Dados, Python 3, SQL/MySQL, Linux e Administração de Windows Server / Active Directory**
+- 🌱 Focando agora em: **Análise de Dados, SQL/MySQL, Linux e Administração de Windows Server / Active Directory**
 
 ---
 
