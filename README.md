@@ -38,6 +38,6 @@
 - **Python Essentials 1** — Cisco Networking Academy
 - **AWS Academy Cloud Foundations** — Amazon Web Services (AWS)
 - **Fundamentos de Redes & Fundamentos de Segurança Cibernética** — Cisco Networking Academy
-- **SQL e MySQL Completo (113 aulas · 7h 48m)** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
+- **SQL e MySQL Completo** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
 - **Power BI (Visualização e Análise de Dados)** — Fundação Bradesco
 
