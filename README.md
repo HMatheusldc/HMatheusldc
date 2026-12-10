@@ -37,6 +37,5 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
 - **AWS Academy Cloud Foundations** — Amazon Web Services
 - **Fundamentos de Redes & Segurança Cibernética** — Cisco Networking Academy
 - **SQL e MySQL Completo** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
-- **Power BI** — ETL, modelagem de dados, cálculos, visualização e automatização no Power BI Online
+- **Aplicação do Power BI para Aprimoramento da Gestão** — ENAP (ETL, modelagem de dados, cálculos, visualização e automatização no Power BI Online)
 
-> *"A tecnologia não se resume a escrever código — trata-se de construir soluções seguras, confiáveis e bem estruturadas que resolvam problemas reais."*
