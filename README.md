@@ -4,8 +4,10 @@
 
 - 🎓 Cursando Engenharia de Software na UNIVAG (5º semestre)
 - 💻 Atuação no **Projeto Easy Read** (UNIVAG) na estruturação de armazenamento local com IndexedDB/Dexie.js e conversão de obras em JSON/Markdown, além de participação no **DATAHack UNIVAG 2026** com filtragem e análise de dados em Python
+- 📊 Base concluída em **SQL / MySQL** (113 aulas — consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão básica de usuários) e **Power BI** (ETL, modelagem, cálculos, dashboards, publicação e automatização no Power BI Online)
 - 🔐 Direcionando os estudos para **Infraestrutura de TI, Suporte Técnico, Redes e Cibersegurança**
 - 🌱 Focando agora em: **Análise de Dados, SQL/MySQL, Linux e Administração de Windows Server / Active Directory**
+- ⚡ Fora do código: **games no PC, futebol e vôlei**
 
 ---
 
@@ -32,13 +34,12 @@
 
 ---
 
-## 📜 Certificados & Cursos
+## 📜 Certificações & Cursos
 
 - **Fundamentos do Suporte Técnico** — Google / Coursera
 - **Python Essentials 1** — Cisco Networking Academy
 - **AWS Academy Cloud Foundations** — Amazon Web Services (AWS)
 - **Fundamentos de Redes & Fundamentos de Segurança Cibernética** — Cisco Networking Academy
-- **SQL e MySQL Completo** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
-- **Power BI (Visualização e Análise de Dados)** — Fundação Bradesco
+- **SQL e MySQL Completo (113 aulas · 7h 48m)** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
+- **Power BI (7 Módulos)** — Obtenção e transformação de dados (ETL), modelagem, cálculos, visualização, publicação e automatização no Power BI Online
 
-⚡ Fora do código: **games, futebol e vôlei**
