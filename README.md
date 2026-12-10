@@ -7,7 +7,7 @@
 Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura de TI, Suporte Técnico, Redes, Cibersegurança e Análise de Dados**. Atuei no **Projeto Easy Read** (armazenamento local com IndexedDB/Dexie.js e estruturação de conteúdo em JSON/Markdown) e no **DATAHack UNIVAG 2026** (filtragem e análise de dados com Python).
 
 - 🌱 **Estudando:** Análise de Dados, SQL/MySQL, Linux e Windows Server / Active Directory
-- ⚡ **Fora do código:** games no PC, futebol e vôlei
+- ⚡ **Fora do código:** games, futebol e vôlei
 
 ## 🛠️ Tech Stack
 
@@ -46,4 +46,3 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
 | **SQL e MySQL Completo** | Udemy | Consultas, `JOIN`s, `SUBQUERY`s, `VIEW`s, `CRUD` e usuários |
 | **Aplicação do Power BI para Aprimoramento da Gestão** | ENAP | ETL, modelagem, cálculos, dashboards e Power BI Online |
 
-> *"A tecnologia não se resume a escrever código — trata-se de construir soluções seguras, confiáveis e bem estruturadas que resolvam problemas reais."*
