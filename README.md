@@ -35,7 +35,7 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
 - **Fundamentos do Suporte Técnico** — Google / Coursera
 - **Windows Server 2016: Active Directory** — IFRS
 - **AWS Academy Cloud Foundations** — Amazon Web Services
-- - **Python Essentials 1** — Cisco Networking Academy
+- **Python Essentials 1** — Cisco Networking Academy
 - **Fundamentos de Redes & Segurança Cibernética** — Cisco Networking Academy
 - **SQL e MySQL Completo** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
 - **Aplicação do Power BI para Aprimoramento da Gestão** — ENAP (ETL, modelagem de dados, cálculos, visualização e automatização no Power BI Online)
