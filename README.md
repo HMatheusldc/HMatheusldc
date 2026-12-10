@@ -2,7 +2,8 @@
 
 **Estudante de Engenharia de Software · UNIVAG** · Várzea Grande, MT
 
-[![GitHub](https://img.shields.io/badge/GitHub-HMatheusldc-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HMatheusldc)
+[![GitHub](https://img.shields.io/badge/GitHub-HMatheusldc-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HMatheusldc)  
+
 [![Steam](https://img.shields.io/badge/Steam-NoteMa0-171a21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/NoteMa0/)
 
 Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura de TI, Suporte Técnico, Redes, Cibersegurança e Análise de Dados**. Atuei no **Projeto Easy Read** (armazenamento local com IndexedDB/Dexie.js e estruturação de conteúdo em JSON/Markdown) e no **DATAHack UNIVAG 2026** (filtragem e análise de dados com Python).
