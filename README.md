@@ -4,9 +4,8 @@
 
 - 🎓 Cursando Engenharia de Software na UNIVAG (5º semestre)
 - 💻 Atuação no **Projeto Easy Read** (UNIVAG) na estruturação de armazenamento local com IndexedDB/Dexie.js e conversão de obras em JSON/Markdown, além de participação no **DATAHack UNIVAG 2026** com filtragem e análise de dados em Python
-- 📊 Base concluída em **Power BI** (Fundação Bradesco) e **SQL / MySQL** (113 aulas — consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão básica de usuários)
 - 🔐 Direcionando os estudos para **Infraestrutura de TI, Suporte Técnico, Redes e Cibersegurança**
-- 🌱 Focando agora em: **Análise de Dados, Python 3, SQL/MySQL, Linux e Administração de Windows Server / Active Directory**
+- 🌱 Focando agora em: **Análise de Dados, SQL/MySQL, Linux e Administração de Windows Server / Active Directory**
 
 ---
 
@@ -33,17 +32,12 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📜 Certificações & Cursos
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=HMatheusldc&show_icons=true&theme=dark" alt="Estatísticas do GitHub de Hélio Matheus" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HMatheusldc&layout=compact&theme=dark" alt="Linguagens mais usadas" height="165" />
-</p>
+- **Fundamentos do Suporte Técnico** — Google / Coursera
+- **Python Essentials 1** — Cisco Networking Academy
+- **AWS Academy Cloud Foundations** — Amazon Web Services (AWS)
+- **Fundamentos de Redes & Fundamentos de Segurança Cibernética** — Cisco Networking Academy
+- **SQL e MySQL Completo (113 aulas · 7h 48m)** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
+- **Power BI (Visualização e Análise de Dados)** — Fundação Bradesco
 
-> ⚠️ *Nota sobre as imagens de estatísticas:* serviços externos como `github-readme-stats.vercel.app` podem ficar temporariamente indisponíveis ou com limite de requisições (é o motivo de os ícones aparecerem partidos na imagem de referência). Se quiser algo 100% estável sem depender de servidores externos de terceiros, pode remover esse bloco ou usar apenas texto e repositórios fixados (*pinned*).
-
----
-
-## 💡 Filosofia
-
-> *"A tecnologia não se resume a escrever código — trata-se de construir soluções seguras, confiáveis e bem estruturadas que resolvam problemas reais."*
