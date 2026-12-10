@@ -32,7 +32,7 @@
 
 ---
 
-## 📜 Certificações & Cursos
+## 📜 Certificados & Cursos
 
 - **Fundamentos do Suporte Técnico** — Google / Coursera
 - **Python Essentials 1** — Cisco Networking Academy
@@ -41,3 +41,4 @@
 - **SQL e MySQL Completo** — Consultas, `JOIN`s, agregações, `SUBQUERY`s, `VIEW`s, `DDL`/`CRUD` e gestão de usuários
 - **Power BI (Visualização e Análise de Dados)** — Fundação Bradesco
 
+⚡ Fora do código: **games, futebol e vôlei**
