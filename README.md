@@ -37,7 +37,7 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
 
 ## 📜 Certificados & Cursos
 
-| Curso / Certificação | Instituição / Plataforma | Foco Principal |
+| Curso / Certificado | Instituição / Plataforma | Foco Principal |
 | :--- | :--- | :--- |
 | **Fundamentos do Suporte Técnico** | Google / Coursera | Troubleshooting, redes, sistemas e atendimento |
 | **Windows Server 2016: Active Directory** | IFRS | Domínios, GPOs, usuários e administração |
