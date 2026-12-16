@@ -35,14 +35,17 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" alt="DBeaver" title="DBeaver" width="44" height="44" />
 </p>
 
-## 📜 Certificados & Cursos
+## 📜 Cursos e Certificados
 
 | Curso / Certificado | Instituição / Plataforma | Foco Principal |
 | :--- | :--- | :--- |
 | **Fundamentos do Suporte Técnico** | Google / Coursera | Troubleshooting, redes, sistemas e atendimento |
-| **Windows Server 2016: Active Directory** | IFRS | Domínios, GPOs, usuários e administração |
+| **Windows Server 2016: Active Directory** | IFRS | Domínios, GPOs, usuários, backup e administração |
+| **Linux Essencial** | Alura | Terminal, comandos, permissões, processos e pacotes (APT) |
+| **CCNA: Introdução às Redes & Cibersegurança** | Cisco Networking Academy | Protocolos, endereçamento IP, VLANs e defesa de redes |
+| **Especialização em PostgreSQL para Todos** | Google | Modelagem relacional, consultas SQL, chaves e índices |
+| **Banco de Dados** | Fundação Bradesco | Fundamentos de bancos de dados relacionais e SQL |
+| **Aplicação do Power BI para Aprimoramento da Gestão** | ENAP | ETL, modelagem, cálculos DAX, dashboards e Power BI Online |
 | **Python Essentials 1** | Cisco Networking Academy | Lógica, estruturas de dados e scripts em Python |
-| **AWS Academy Cloud Foundations** | Amazon Web Services | Arquitetura em nuvem, segurança e serviços AWS |
-| **CCNA: Introdução às Redes & Cibersegurança** | Cisco Networking Academy | Protocolos, endereçamento IP e defesa de redes |
-| **Aplicação do Power BI para Aprimoramento da Gestão** | ENAP | ETL, modelagem, cálculos, dashboards e Power BI Online |
+| **AWS Academy Cloud Foundations** | Amazon Web Services | Arquitetura em nuvem, segurança, IAM e serviços AWS |
 
