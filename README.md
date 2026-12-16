@@ -7,7 +7,7 @@
 
 Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura de TI, Suporte Técnico, Redes, Cibersegurança e Análise de Dados**. Atuei no **Projeto Easy Read** (armazenamento local com IndexedDB/Dexie.js e estruturação de conteúdo em JSON/Markdown) e no **DATAHack UNIVAG 2026** (filtragem e análise de dados com Python).
 
-- 🌱 **Estudando:** Análise de Dados, SQL/MySQL, Linux e Windows Server / Active Directory
+- 🌱 **Estudando:** Análise de Dados, Java e SQL/MySQL
 - ⚡ **Fora do código:** games, futebol e vôlei
 
 ## 🛠️ Tech Stack
@@ -44,6 +44,5 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
 | **Python Essentials 1** | Cisco Networking Academy | Lógica, estruturas de dados e scripts em Python |
 | **AWS Academy Cloud Foundations** | Amazon Web Services | Arquitetura em nuvem, segurança e serviços AWS |
 | **CCNA: Introdução às Redes & Cibersegurança** | Cisco Networking Academy | Protocolos, endereçamento IP e defesa de redes |
-| **SQL e MySQL Completo** | Udemy | Consultas, `JOIN`s, `SUBQUERY`s, `VIEW`s, `CRUD` e usuários |
 | **Aplicação do Power BI para Aprimoramento da Gestão** | ENAP | ETL, modelagem, cálculos, dashboards e Power BI Online |
 
