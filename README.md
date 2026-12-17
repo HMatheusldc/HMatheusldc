@@ -1,5 +1,3 @@
-# Olá 👋, Eu sou Hélio Matheus
-
 **Estudante de Engenharia de Software · UNIVAG** · Várzea Grande, MT
 
 [![GitHub](https://img.shields.io/badge/GitHub-HMatheusldc-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HMatheusldc)
@@ -24,16 +22,26 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
   <img src="https://img.icons8.com/color/96/power-bi.png" alt="Power BI" title="Power BI" width="44" height="44" />
 </p>
 
+
 **Sistemas & Ferramentas**
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows Server" title="Windows Server" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/96/virtualbox.png" alt="VirtualBox" title="VirtualBox" width="44" height="44" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" alt="DBeaver" title="DBeaver" width="44" height="44" />
 </p>
+
+## ⭐ Favoritos
+
+| Linguagem Favorita | SQL Favorito | Simulador de Redes Favorito |
+| :---: | :---: | :---: |
+| [![Linguagem Favorita](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/HMatheusldc) | [![SQL Favorito](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://github.com/HMatheusldc) | [![Simulador de Redes Favorito](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://github.com/HMatheusldc) |
+
+
 
 ## 📜 Cursos e Certificados
 
