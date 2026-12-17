@@ -26,7 +26,7 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
 **Sistemas & Ferramentas**
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="44" height="44" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows Server" title="Windows Server" width="44" height="44" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows Server / Active Directory" title="Windows Server / Active Directory" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/96/virtualbox.png" alt="VirtualBox" title="VirtualBox" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/cisco/1BA0D7" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" width="44" height="44" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44" />&nbsp;&nbsp;
