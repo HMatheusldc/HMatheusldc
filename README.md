@@ -53,4 +53,5 @@ Estudante no 5º semestre de Engenharia de Software com foco em **Infraestrutura
 | **Aplicação do Power BI para Aprimoramento da Gestão** | ENAP | ETL, modelagem, cálculos DAX, dashboards e Power BI Online |
 | **Python Essentials 1** | Cisco Networking Academy | Lógica, estruturas de dados e scripts em Python |
 | **AWS Academy Cloud Foundations** | Amazon Web Services | Arquitetura em nuvem, segurança, IAM e serviços AWS |
+| **Java COMPLETO (POO + Projetos)** | Udemy | Java COMPLETO Programação Orientada a Objetos + Projetos |
 
